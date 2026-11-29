@@ -27,7 +27,7 @@ jobs:
           git config user.name "af-bot"; git config user.email "bot@users.noreply.github.com"
           git add data/raw data/state public/data public/logos
           if ! git diff --cached --quiet; then git commit -m "chore: refresh data" && git push; fi
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with: { node-version: 20, cache: npm }
       - run: npm ci && npm run build
       - name: Render share cards
