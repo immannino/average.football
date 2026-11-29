@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v7
 
       # No floating v10 tag (moving majors stop at v7); v10.4.0 is the current release.
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v7
         with:
           # Floor of requires-python in pyproject.toml. duckdb publishes cp312-abi3 wheels.
           python-version: "3.12"
