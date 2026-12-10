@@ -37,7 +37,7 @@ jobs:
         if: github.event_name != 'push'
         with: { name: share-cards, path: out/cards, retention-days: 14 }
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with: { path: dist }
   deploy:
     needs: build
